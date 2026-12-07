@@ -1,8 +1,8 @@
-## Week 4- Bionmial logistic regression
+## Week 4- Bionmail logistic regression
 
 ### Introduction:
 
-I invesitaged whether Ashford's probability of winning was deinfluenced by match location and oponent ranking. The data set consisted of 46 matches, with 23 played at home and 23 played away.
+I investigated whether Ashford's probability of winning was influenced by match location and opponent ranking. The data set consisted of 46 matches, with 23 played at home and 23 played away.
 
 
 ### Data preparation 
@@ -35,7 +35,7 @@ The confidence interval for opponent ranking includes zero, providing insufficie
 
 ### Model selection 
 
-I used $$drop1()$$ with a ch-squared test to investigate whether removing individual explanatory variables significantly reduced the model’s fit. This allowed me to assess whether a simpler model would be appropriate.
+I used $$drop1()$$ with a chi-squared test to investigate whether removing individual explanatory variables significantly reduced the model’s fit. This allowed me to assess whether a simpler model would be appropriate.
 
 I subsequently fitted a reduced model containing only opponent ranking to investigate whether match location provided additional explanatory power. 
 
