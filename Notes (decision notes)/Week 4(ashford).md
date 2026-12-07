@@ -1,4 +1,4 @@
-## Week 4- Bionmail logistic regression
+## Week 4- Binomial logistic regression
 
 ### Introduction:
 
