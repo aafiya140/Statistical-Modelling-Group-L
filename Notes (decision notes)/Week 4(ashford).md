@@ -44,6 +44,17 @@ I subsequently fitted a reduced model containing only opponent ranking to invest
 
 Removing match location increased the residual deviance by 6.152 (p=0.013), indicating statistically significant deterioration in model fit.
 
-Futhermore, the full reduced 
+Furthermore, the full reduced model produced a lower AIC of 60.41 compared with 64.56 for the reduced model. Therefore, I preferred the full model because it provided a better balance between model fit and complexity.
+
+### Model Diagnostics 
+
+I examined standardised deviance resides against probabilities to identify observations that were prolly predicted by the model.
+
+<img width="700" height="370" alt="1142131A-3AA9-4273-8B01-ECE9C92DF7C0" src="https://github.com/user-attachments/assets/ac85cb99-af34-4251-be9f-842eafd6c6ea" />
+
+The residual plot displays two distinct curves, which is expected given the binary nature of the response variable. The upper curve represents wins, while the lower curve represents draws and losses. 
+
+All standardised deviance residuals fall within +/- 2, suggesting that the are no particularly extreme residuals. Further diagnostic checks would be enquired to fully assess model adequacy. 
+
 
 
