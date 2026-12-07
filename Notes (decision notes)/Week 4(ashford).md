@@ -46,15 +46,18 @@ Removing match location increased the residual deviance by 6.152 (p=0.013), indi
 
 Furthermore, the full reduced model produced a lower AIC of 60.41 compared with 64.56 for the reduced model. Therefore, I preferred the full model because it provided a better balance between model fit and complexity.
 
-### Model Diagnostics 
+### Reduced model 
 
-I examined standardised deviance resides against probabilities to identify observations that were prolly predicted by the model.
+I fitted a reduced model contains only opponent ranking to investigate whether a simpler model could adequately explain the probability of winning without accounting for match locations.
 
-<img width="700" height="370" alt="1142131A-3AA9-4273-8B01-ECE9C92DF7C0" src="https://github.com/user-attachments/assets/ac85cb99-af34-4251-be9f-842eafd6c6ea" />
+The estimated coefficient for opponent raking was 0.077, suggesting a positive association between numerical opponent raking and the probability of wining. However, this relationship was statistically insignificant at the 5% level (p= 0.087).
 
-The residual plot displays two distinct curves, which is expected given the binary nature of the response variable. The upper curve represents wins, while the lower curve represents draws and losses. 
+I subsequently conducted a likelihood ratio test to determine whether opponent ranking alone significantly improved the model compared with an intercept-only model. The resulting p-value of 0.077 provided insufficient evidence that opponent ranking alone significantly improved model fit.
 
-All standardised deviance residuals fall within +/- 2, suggesting that the are no particularly extreme residuals. Further diagnostic checks would be enquired to fully assess model adequacy. 
+
+### Conclusion:
+
+The analysis suggests that match location is an important predictor of Ashford’s probability of winning, with the estimated odds of winning at home being approximately 4.89 times those of winning away, holding opponent ranking constant. Although opponent ranking demonstrated a ostive association with winning, it was statistically significant at the 5% level in both models. The full model was therefore preferred over the reduced model due to its lower AIC and the significant deterioration in mole fit following the removal of match location. 
 
 
 
