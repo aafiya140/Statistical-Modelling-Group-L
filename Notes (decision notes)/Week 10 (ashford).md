@@ -43,5 +43,5 @@ I held opponent rank fixed at 12 to illustrate how the predicted outcome distrib
 
 ## Conclusion:
 
-Ashford tended to get better results at home afte accounting for opponent rank. Including venue improved model fit, and the predicted outcomes show how the estimated advantage changes the probabilities of a loss, draw or win. The wide confidence interval limits how precisely I can estimate the size of that advantage.  
+Ashford tended to get better results at home after accounting for opponent rank. Including venue improved model fit, and the predicted outcomes show how the estimated advantage changes the probabilities of a loss, draw or win. The wide confidence interval limits how precisely I can estimate the size of that advantage.  
 
