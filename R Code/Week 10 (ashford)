@@ -1,0 +1,61 @@
+ashford<- read.csv("ashford_matches.csv")
+dim(ashford)
+head(ashford)
+
+#ordered match result
+
+goal_difference<- ashford$goals_scored - ashford$goals_conceded
+ashford$result <- ordered(
+  ifelse(goal_difference > 0, "Win",
+         ifelse(goal_difference == 0, "Draw", "Loss")),
+  levels = c("Loss","Draw", "Win")
+)
+ashford$home_away <- factor(ashford$home_away,
+                            levels = c("Away","Home"))
+with(ashford, table(home_away, result))
+
+# fit the specialised model 
+
+full_model<- MASS::polr(
+  result~home_away + opponent_rank,
+  data = ashford,
+  Hess = TRUE
+)
+rank_only <- MASS::polr(
+  result~ opponent_rank,
+  data = ashford, 
+  Hess = TRUE
+)
+anova(rank_only, full_model)
+
+model_table <- coef(summary(full_model))
+print(model_table)
+
+home_row <- model_table["home_awayHome", ]
+b <- home_row[[1]]
+s <- home_row[[2]]
+
+round(exp(c(
+  odds_ratio = b,
+  lower_95 = b - 1.96 * s,
+  upper_95 = b + 1.96 * s
+)), 2)
+
+#check the assumptions 
+
+a <- glm(I(result != "Loss") ~ home_away + opponent_rank,
+         data = ashford, family = binomial())
+b <- glm(I(result == "Win") ~ home_away + opponent_rank,
+         data = ashford, family= binomial())
+round(cbind(draw_or_win = coef(a)[-1], win_only = coef(b)[-1]),)
+
+# plots 
+
+matches<- data.frame(home_away = c("Away","Home"),
+                     opponent_rank= 12)
+p<- predict(full_model, newdata = matches, type = "probs")
+barplot(t(p),beside = TRUE, names.arg = c("Away", "Home"),
+        col = c("indianred","grey55", "steelblue"),
+        ylim = c(0,1), ylab= "Predicted probability",
+        main = "Ashford against a rank-12 opponenet",
+        legend.text = colnames(p))
