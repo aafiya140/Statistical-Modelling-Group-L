@@ -19,4 +19,29 @@ I exponentiated the home coefficient to obtain an **odds ratio of 5.25**. At the
 
 <img width="815" height="185" alt="0AD27183-3833-4F8F-9070-A6591492A1D7" src="https://github.com/user-attachments/assets/d7f65481-9739-46af-808e-195330ccbf33" />
 
+## Checking the proportional-odds assumption 
+
+The model assumes that each predictor has the same effect on the log-odds at both cut-offs in the ordered outcome. To check this informally, I fitted separate binary logistic regressions and compared their coefficients.  
+
+
+| Predictor | Draw or win versus loss | Win versus draw or loss |
+| --- | ---: | ---: |
+| Home versus away | 2.01 | 1.59 |
+| Opponent rank | 0.16 | 0.09 |
+
+The home coefficients were positive in both comparisons, although they differed in size. The check shows a consistent direction for the home association. With 46 matches, it provides limited evidence about whether the effects are equal, so I interpret 5.25 as the common odds ratio estimated under the model’s assumption. 
+
+
+## Predicted outcomes against a rank-12 opponent 
+
+I held opponent rank fixed at 12 to illustrate how the predicted outcome distribution changes with venue. The predicted probability of a win was **64% at home and 26% away**, a difference of about  **39% points** using the unrounded estimates. Th predicted probability of a loss was **13% at home and 44% away**, while the predicted probability of a draw was **23% at home and 30% away**.
+
+<img width="1600" height="960" alt="2D7C8682-9AB8-4F6E-B9BE-1F0C1BB1370A" src="https://github.com/user-attachments/assets/43c39fa1-1fc3-4342-9759-583f96bde015" />
+
+*Figure 1. Predicted probabilities of a loss, draw and win for Ashford against a rank-12 opponent, estimates from the ordinal logistic regression.*
+
+
+## Conclusion:
+
+Ashford tended to get better results at home afte accounting for opponent rank. Including venue improved model fit, and the predicted outcomes show how the estimated advantage changes the probabilities of a loss, draw or win. The wide confidence interval limits how precisely I can estimate the size of that advantage.  
 
