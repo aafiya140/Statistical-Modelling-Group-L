@@ -1,0 +1,6 @@
+**Aafiya:** Week 2 and Week 4(league players) R code and decision notes.
+**Heenam:** Week 3 and Week 9 R code and decision notes.
+**Alex:** Week 3 and Week 6 R code and decision notes.
+**Rothan:** Week 5 and 8 R code and decision notes.
+**Riz:**
+**Salma:** Week 4 and Week 10 (ashford players) R code and decision notes 
