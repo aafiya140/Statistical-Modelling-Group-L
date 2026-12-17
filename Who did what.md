@@ -8,6 +8,6 @@
 
 **Rothan:** Week 5 and 8 R code and decision notes.
 
-**Raj: Week 5 R code , decision notes and Output Plots
+Raj: Week 5 R code , decision notes and Output Plots
 
 **Salma:** Week 4 and Week 10 (ashford players) R code and decision notes 
