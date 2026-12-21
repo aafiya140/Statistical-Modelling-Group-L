@@ -6,7 +6,7 @@
 
 **Alex:** Week 3 and Week 6 R code and decision notes.
 
-**Rothan:** Week 5 and 8 R code and decision notes.
+**Rothan:** Week 5 and Week 8 R code and decision notes. Question 1 (injury): R code (`Q1 injury analysis FINAL.R`: club effect, training load × position interaction, model checks) and output plots, with Aafiya.
 
 Raj: Week 5 R code , decision notes and Output Plots
 
